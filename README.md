@@ -1,23 +1,31 @@
 # Hola, soy Erwin González 👋
 
-**IA y tecnología, explicadas fácil** · Cartagena, Colombia 🇨🇴
+**IA aplicada al comercio exterior · Ciberseguridad · Automatización** · Cartagena, Colombia 🇨🇴
 
-Llevo más de 20 años en comercio exterior y logística portuaria y multimodal (ITT, Evergreen, Hamburg Süd, CSAV). Mi carrera es el comercio internacional; la inteligencia artificial es mi complemento: la aprendí por mi cuenta y hoy la aplico para que la carga, los datos y los procesos se muevan mejor.
+Mi formación tradicional es el comercio internacional, con más de 20 años en logística portuaria y multimodal (ITT, Evergreen, Hamburg Süd, CSAV). Hoy aplico la inteligencia artificial y la tecnología para desarrollar soluciones para el comercio exterior: automatizar procesos, ordenar datos y hacer que la carga se mueva mejor.
 
-## 🚢 En qué estoy
+## 🚢 IA aplicada al comercio exterior
 
+- Desarrollo herramientas y flujos con IA para procesos de logística y comercio internacional.
 - **NAVISAI**: newsletter sobre IA aplicada al comercio internacional, la logística y el supply chain.
 - **Videos "Día N"**: noticias y términos de IA explicados fácil, un video cada día en YouTube y TikTok.
-- **Ciberseguridad**: aprendiendo hacking ético con apoyo de la IA. 🥈 Segundo puesto en el CTF de Ethical Hacking de vdp.do (diciembre 2026).
-- **UNAD**: estudio negocios internacionales, marketing e inglés.
+
+## 🔐 Ciberseguridad y hacking ético
+
+El hacking ético es buscar fallas de seguridad en un sistema, con permiso de su dueño, para corregirlas antes de que alguien las aproveche: siempre con autorización, dentro de un alcance acordado y reportando lo que se encuentra. Hoy la carga también se mueve por sistemas, datos y plataformas, y protegerlos es parte del negocio.
+
+- 🥈 Segundo puesto en el CTF de Ethical Hacking de vdp.do (diciembre 2026).
+- Practico retos CTF (Capture The Flag) en CyLab Security Academy (antes picoCTF).
+- Uso la IA como copiloto para entender vulnerabilidades, analizar código y documentar cada hallazgo.
+- Conceptos que estoy trabajando: OWASP Top 10, inyección SQL, XSS, criptografía, análisis forense, OSINT y reconocimiento web.
+
+## 🛠️ Herramientas
+
+Python · Claude Code · Antigravity · Codex · Claude · Git y GitHub
 
 ## 🧠 Lo que me interesa
 
 IA aplicada a la logística y el comercio exterior · Agentes y automatización · Hacking ético y CTF · Tecnología y deporte
-
-## 🛠️ Con qué trabajo
-
-Claude · Claude Code · Beehiiv · Canva
 
 ## 📫 Dónde encontrarme
 
